@@ -1,0 +1,149 @@
+body{
+  background-image: url(../img/bg-desktop.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: hsl(257, 40%, 49%); 
+  color: white;
+  min-height: 90vh;
+  padding: 50px;
+}
+
+.logo{
+  margin-bottom: 1rem;
+  padding-right: 1rem;
+  margin-right: 1rem;
+}
+
+.content{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+.content-image img{
+  padding-left: 2rem;
+  margin-top: 2rem;
+}
+
+
+.content-text{
+  color: white;
+  padding-left: 3.5rem;
+  padding-right: 3rem;
+  margin-bottom: 7rem;
+}
+
+.content-text h2{
+  font-size: 35px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: 'open-sans', sans-serif;
+}
+
+.content-text p{
+  font-size: 19.5px;
+  font-family: 'poppiens',sans-serif;
+}
+
+.content-text button{
+  padding: 15px 45px;
+  border: none;
+  border-radius: 35px;
+  color: hsl(257, 40%, 49%); 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.more{
+  width: 30px;
+  height: 20px;
+  padding: .3rem;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease 
+}
+
+.end{
+  display: flex;
+  justify-content: end;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.end img{
+  width: 25px;  
+  height: 18px;
+}
+
+button:hover{
+  background-color: hsl(318, 71%, 69%); 
+}
+
+
+@media (max-width: 768px) {
+  body {
+    background-image: url(../img/bg-mobile.svg);
+    background-size: contain;
+    background-position: top center;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .content {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-top: 2rem;
+  }
+
+  .content-image img {
+    width: 90%;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .content-text {
+    padding: 0;
+    margin: 2rem 0;
+  }
+
+  .content-text h2 {
+    font-size: 26px;
+  }
+
+  .content-text p {
+    font-size: 16px;
+    padding: 0 1rem;
+  }
+
+  .content-text button {
+    padding: 12px 35px;
+    font-size: 16px;
+  }
+
+  .end {
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .more {
+    width: 35px;
+    height: 35px;
+  }
+
+  .end img {
+    width: 18px;
+    height: 18px;
+  }
+}
